@@ -1,0 +1,19 @@
+{
+  "name": "gbpusd-manual-signal-assistant",
+  "version": "1.0.0",
+  "description": "Local-first manual-only GBP/USD day-trading signal assistant with deterministic risk controls and Ollama review.",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/run-tests.js"
+  },
+  "keywords": [
+    "gbpusd",
+    "manual-trading",
+    "paper-trading",
+    "ollama",
+    "risk-management"
+  ],
+  "license": "UNLICENSED"
+}
